@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  
+  --color-surface: #0a122a;
+  --color-primary: #85ff93;
+  --color-primary-container: #09e85e;
+  --color-secondary: #89d1e4;
+  --color-surface-container: #171e37;
+  --color-surface-container-low: #131a33;
+  --color-surface-container-high: #212942;
+  --color-surface-container-highest: #2c344d;
+  --color-on-surface-variant: #bacbb6;
+  --color-outline-variant: #3c4b3b;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-[#dbe1ff] font-body overflow-x-hidden;
+  }
+}
+
+.lucida-accent {
+  font-family: serif; /* Fallback for Lucida Blackletter */
+  font-style: italic;
+}
+
+.grain-overlay {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD8G-mT7FtVbqfTRU0vS1NfnxoodLDktr8Mau6C70PvgIdrhpbX31cEfNzkkaEMzskOzWu1hno5IXV1sJSGn13JY926KzAIEL_J1vIIt4Z8c_tGSxD0bv0EqRAVwlvf7XeRQIVlpJqN31c5sNEK8ZjtgcD3J3UHzFEcSkagEXdr9zDBgXMim_KqfrtufkZpZXYTY5YtCngNF4q93Tu-zLlZwLikWidrzJjZwzbZxcffhzDXFyf_9D54nMMI1GYhGcV-zsyI31GfofE);
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.text-glow-primary {
+  text-shadow: 0 0 15px rgba(9, 232, 94, 0.4);
+}
+
+.glass-panel {
+  backdrop-filter: blur(20px);
+  background: rgba(44, 52, 77, 0.6);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
